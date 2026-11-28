@@ -1,0 +1,17 @@
+{
+  "name": "Ana Claudia de Jesus - Reflexologia",
+  "short_name": "Reflexologia",
+  "description": "Reflexologia podal, facial e corporal com Ana Claudia de Jesus",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef9f3",
+  "theme_color": "#78a083",
+  "icons": [
+    {
+      "src": "Logo-TerapeutaAnaClaudiadeJesus.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
